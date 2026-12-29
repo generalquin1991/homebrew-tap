@@ -25,9 +25,9 @@
 class Holdcom < Formula
   desc "On-demand serial take-over without resetting the MCU (picocom-like)"
   homepage "https://github.com/generalquin1991/holdcom"
-  url "https://github.com/generalquin1991/holdcom/archive/refs/tags/v0.1.10.tar.gz"
-  sha256 "c211bb790ca66c56908eedbd40e693552d74f1d3d6550c9fef620e9738ac62f1"
-  version "0.1.10"
+  url "https://github.com/generalquin1991/holdcom/archive/refs/tags/v0.1.11.tar.gz"
+  sha256 "54c1f6310ed51a8680c9fecfc1e3d47c9d523747b7e9fcf9e975e9320aa7cc06"
+  version "0.1.11"
   license "MIT"
 
   # No `depends_on "python"`: the script is pure stdlib and uses the
@@ -44,6 +44,6 @@ class Holdcom < Formula
 
   test do
     assert_match "usage: holdcom", shell_output("#{bin}/holdcom --help")
-    assert_match "holdcom 0.1.10", shell_output("#{bin}/holdcom --version")
+    assert_match "holdcom 0.1.11", shell_output("#{bin}/holdcom --version")
   end
 end
